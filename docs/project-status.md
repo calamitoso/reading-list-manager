@@ -1,18 +1,21 @@
 # Project status
 
-> Maintained by $persona-project-manager. Updated on every invocation.
-
 ## Current step
-Not started.
+Main view
 
 ## Completed
-None.
+- [x] Build scaffolding all views and navigation buttons
 
 ## Remaining
-Pending solution design approval.
+- [ ] Main view
+- [ ] Add book view 
+- [ ] Individual shelf view
+- [ ] Apply design polish
+- [ ] Run quality gates
+- [ ] Commit
 
 ## Flags or blockers
-None.
+Demo seed data was added before completing the Main view step so the current scaffold can be tested with representative books.
 
 ## Done signal
 Pending.

@@ -41,3 +41,22 @@ export function getCurrentDateString() {
 export function getTickSpeed() {
   return window.__DEMO__?.tickSpeed ?? 1000
 }
+
+const SEEDED_BOOKS = [
+  { id: 'book-1', title: 'A Wizard of Earthsea', shelfId: 'want-to-read' },
+  { id: 'book-2', title: 'Invisible Cities', shelfId: 'want-to-read' },
+  { id: 'book-3', title: 'The Left Hand of Darkness', shelfId: 'want-to-read' },
+  { id: 'book-4', title: 'Braiding Sweetgrass', shelfId: 'reading' },
+  { id: 'book-5', title: 'The Overstory', shelfId: 'reading' },
+  { id: 'book-6', title: 'Kindred', shelfId: 'done' },
+  { id: 'book-7', title: 'Station Eleven', shelfId: 'done' },
+]
+
+/**
+ * Returns demo seed books for the current session.
+ * Replace this with an empty array when the app is ready for real entry flow.
+ * @returns {Array<{id: string, title: string, shelfId: string}>}
+ */
+export function getSeedBooks() {
+  return SEEDED_BOOKS
+}
