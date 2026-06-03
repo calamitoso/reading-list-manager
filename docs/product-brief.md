@@ -1,23 +1,36 @@
 # Product brief
 
-> Filled live in conversation with the product stakeholder.
-> Invoke $persona-product-owner at any point to review and pressure-test this document.
-
----
+Build a reading list manager. The user can add books they want to read, move them through three stages — Want to Read, Reading, and Done — and see a summary of their progress across all stages.
 
 ## 1. Problem restatement
-<!-- In your own words, what problem are we solving? -->
+A reading list manager. 
+
+Users can add books. They can't add the same book (by title) twice. They can't add more than the max limit of books configured initially to 100.
+
+There is a concept of 3 shelves: Want to Read, Reading, and Done.
+
+New books default to want to read but user can choose where to place them when they add them.
+
+Shelves display books sorted alphabetically.
+
+Moving books across shelves is achieved by selecting to which shelve the user wants to move the book. There's no restriction to how many times books are moved.
+
+Books can be deleted. Requires user confirmation. Delete action can be cancelled. 
 
 ## 2. Questions and answers
-<!-- A record of clarifying questions raised and decisions reached during the stakeholder conversation. -->
+None at the moment
 
 ## 3. Assumptions
-<!-- What are you treating as true in order to proceed? Be explicit. -->
+Limit of 100 books to keep things simple for POC
 
 ## 4. MVP scope and success criteria
-<!-- What ships in this session, and what does done look like for each item.
-     If it is on this list it is in scope and a success criterion.
-     If it is not on this list it is deferred. -->
+Users can view their shelves.
+Individual shelf screen which lists all books in that shelf.
+Users can see a simple progress summary across shelves.
+Books can be added and removed.
+Deleting a book requires confirmation and can be cancelled.
+Shelves are hardcoded as Want to Read, Reading, and Done.
 
 ## 5. Out of scope and tradeoffs
-<!-- What are we deliberately not building? What are we trading off to stay scoped? Name it so it cannot creep in. -->
+Editing book title after creation
+Creating custom shelves

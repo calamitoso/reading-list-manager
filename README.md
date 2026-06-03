@@ -1,4 +1,4 @@
-# Frontend Pair-Programming Starter
+# Reading List Manager
 
 A lightweight frontend pair-programming starter for interview practice and live coding sessions.
 
