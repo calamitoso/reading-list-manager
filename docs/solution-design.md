@@ -55,6 +55,7 @@ Book:
 - id: string
 - title: string
 - shelfId: 'want-to-read' | 'reading' | 'done'
+- coverColor: string
 
 
 ## 4. Views (state machine)

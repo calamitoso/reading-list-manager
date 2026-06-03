@@ -1,21 +1,22 @@
 # Project status
 
 ## Current step
-Main view
+None.
 
 ## Completed
 - [x] Build scaffolding all views and navigation buttons
+- [x] Main view
+- [x] Add book view 
+- [x] Individual shelf view
+- [x] Apply design polish
+- [x] Run quality gates
+- [x] Commit
 
 ## Remaining
-- [ ] Main view
-- [ ] Add book view 
-- [ ] Individual shelf view
-- [ ] Apply design polish
-- [ ] Run quality gates
-- [ ] Commit
+None.
 
 ## Flags or blockers
-Demo seed data was added before completing the Main view step so the current scaffold can be tested with representative books.
+None.
 
 ## Done signal
-Pending.
+Session complete. All implementation steps done. Quality assessment passed.

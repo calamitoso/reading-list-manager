@@ -42,15 +42,70 @@ export function getTickSpeed() {
   return window.__DEMO__?.tickSpeed ?? 1000
 }
 
-const SEEDED_BOOKS = [
-  { id: 'book-1', title: 'A Wizard of Earthsea', shelfId: 'want-to-read' },
-  { id: 'book-2', title: 'Invisible Cities', shelfId: 'want-to-read' },
-  { id: 'book-3', title: 'The Left Hand of Darkness', shelfId: 'want-to-read' },
-  { id: 'book-4', title: 'Braiding Sweetgrass', shelfId: 'reading' },
-  { id: 'book-5', title: 'The Overstory', shelfId: 'reading' },
-  { id: 'book-6', title: 'Kindred', shelfId: 'done' },
-  { id: 'book-7', title: 'Station Eleven', shelfId: 'done' },
+const BOOK_COVER_SWATCHES = [
+  '#244b38',
+  '#7c2b22',
+  '#552818',
+  '#2f4a63',
+  '#80652e',
+  '#4f315f',
+  '#8a4f2b',
+  '#335f5b',
 ]
+
+const SEEDED_BOOKS = [
+  {
+    id: 'book-1',
+    title: 'A Wizard of Earthsea',
+    shelfId: 'want-to-read',
+    coverColor: BOOK_COVER_SWATCHES[0],
+  },
+  {
+    id: 'book-2',
+    title: 'Invisible Cities',
+    shelfId: 'want-to-read',
+    coverColor: BOOK_COVER_SWATCHES[1],
+  },
+  {
+    id: 'book-3',
+    title: 'The Left Hand of Darkness',
+    shelfId: 'want-to-read',
+    coverColor: BOOK_COVER_SWATCHES[3],
+  },
+  {
+    id: 'book-4',
+    title: 'Braiding Sweetgrass',
+    shelfId: 'reading',
+    coverColor: BOOK_COVER_SWATCHES[7],
+  },
+  {
+    id: 'book-5',
+    title: 'The Overstory',
+    shelfId: 'reading',
+    coverColor: BOOK_COVER_SWATCHES[4],
+  },
+  {
+    id: 'book-6',
+    title: 'Kindred',
+    shelfId: 'done',
+    coverColor: BOOK_COVER_SWATCHES[5],
+  },
+  {
+    id: 'book-7',
+    title: 'Station Eleven',
+    shelfId: 'done',
+    coverColor: BOOK_COVER_SWATCHES[6],
+  },
+]
+
+/**
+ * Returns a random book cover swatch for newly-created books.
+ * @returns {string}
+ */
+export function getRandomBookCoverColor() {
+  const swatchIndex = Math.floor(Math.random() * BOOK_COVER_SWATCHES.length)
+  return BOOK_COVER_SWATCHES[swatchIndex]
+}
 
 /**
  * Returns demo seed books for the current session.
@@ -58,5 +113,5 @@ const SEEDED_BOOKS = [
  * @returns {Array<{id: string, title: string, shelfId: string}>}
  */
 export function getSeedBooks() {
-  return SEEDED_BOOKS
+  return import.meta.env.VITE_APP_MODE === 'demo' ? SEEDED_BOOKS : []
 }

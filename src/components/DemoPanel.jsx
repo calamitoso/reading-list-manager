@@ -26,13 +26,6 @@ export default function DemoPanel() {
   const [open, setOpen] = useState(true)
   const [currentDate, setCurrentDate] = useState(todayString())
 
-  // Initialize window.__DEMO__ with defaults on mount
-  useEffect(() => {
-    window.__DEMO__ = {
-      currentDate: currentDate,
-    }
-  }, [])
-
   // Keep window.__DEMO__ in sync with panel state
   useEffect(() => {
     if (!window.__DEMO__) window.__DEMO__ = {}
